@@ -1,0 +1,2 @@
+SS THOMSON — Versión 1.0
+Publicar todos los archivos juntos en un alojamiento HTTPS autorizado. Abrir index.html desde Chrome (Android) o Safari (iOS) y añadir a pantalla de inicio. Tras la primera carga completa, el service worker permite uso offline. Los datos son locales, no sincronizados. Exportación Excel mediante CSV; PDF mediante impresión del navegador. WhatsApp requiere conexión. No publicar datos institucionales sin autorización. El archivo HTML también se puede abrir en un computador para una prueba básica, sin instalación PWA. Realizar respaldos periódicos.
